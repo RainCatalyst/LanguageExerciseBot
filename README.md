@@ -17,7 +17,7 @@ USER_ID=... # Telegram user ID
 OPENROUTER_KEY=...
 ```
 
-You can get the OPENROUTER_KEY (for the LLM) from https://openrouter.ai/api/v1
+You can get the `OPENROUTER_KEY` (for the LLM) from https://openrouter.ai/api/v1
 
 ### Run the bot
 You can host or run the bot by running:
